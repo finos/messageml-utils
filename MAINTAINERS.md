@@ -7,14 +7,10 @@ This file lists the maintainers of this repository.
 | GitHub Username | Name | Organization | Email (optional) |
 |----------------|------|--------------|------------------|
 | @Camille-Sym | Camille Vésiez | @SymphonyOSF |  |
-| @FabienVSymphony | Fabien Vicente | @Symphony |  |
 | @Yannick-Malins | Yannick | @SymphonyOSF |  |
-| @jspasquali | jpasquali | @SymphonyOSF |  |
-| @justinesymphony | *please add name* | @SymphonyOSF |  |
 | @sbenmoussati | Salah Benmoussati | @SymphonyOSF |  |
-| @symphony-enrico | Enrico Molino | Symphony |  |
-| @thibauult | Thibault Pensec | @SymphonyOSF  |  |
-| @iaShatalov | Iaroslav Shatalov | @SymphonyOSF |  |
+| @symphony-enrico | Enrico Molino | @SymphonyOSF |  |
+| @thibauult | Thibault Pensec | @SymphonyOSF |  |
 
 
 For information about maintainer responsibilities and resources, see the [FINOS Maintainers Cheatsheet](https://community.finos.org/docs/finos-maintainers-cheatsheet).
